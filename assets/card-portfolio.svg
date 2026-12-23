@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 245" width="580" height="245" role="img" aria-label="Interactive 3D Portfolio">
+  <defs>
+    <linearGradient id="c1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111024"/>
+      <stop offset="100%" stop-color="#1d142b"/>
+    </linearGradient>
+    <linearGradient id="c1accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6b2b"/>
+      <stop offset="100%" stop-color="#ffb84d"/>
+    </linearGradient>
+    <style>
+      .s { font-family: 'Space Grotesk', 'Segoe UI', 'DejaVu Sans', sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="576" height="241" rx="16" fill="url(#c1bg)" stroke="#ff6b2b" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <!-- Top Mini 3D Perspective Wireframe Preview Strip -->
+  <g transform="translate(18, 16)">
+    <rect x="0" y="0" width="544" height="86" rx="11" fill="#0a0c18" stroke="#ff6b2b" stroke-opacity="0.28"/>
+    <!-- Perspective grid lines -->
+    <g stroke="#ff6b2b" stroke-opacity="0.24" stroke-width="1">
+      <line x1="20" y1="86" x2="195" y2="28"/>
+      <line x1="120" y1="86" x2="235" y2="28"/>
+      <line x1="220" y1="86" x2="272" y2="28"/>
+      <line x1="320" y1="86" x2="308" y2="28"/>
+      <line x1="420" y1="86" x2="348" y2="28"/>
+      <line x1="520" y1="86" x2="388" y2="28"/>
+      <line x1="80" y1="66" x2="464" y2="66"/>
+      <line x1="130" y1="48" x2="414" y2="48"/>
+      <line x1="175" y1="34" x2="369" y2="34"/>
+    </g>
+    <!-- Glowing driving track & moving 3D vehicle dot -->
+    <path id="track1" d="M 62 72 Q 185 38 272 58 T 484 44" fill="none" stroke="url(#c1accent)" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <circle r="6" fill="#ff6b2b">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 62 72 Q 185 38 272 58 T 484 44"/>
+    </circle>
+    <circle r="11" fill="#ff6b2b" opacity="0.3">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 62 72 Q 185 38 272 58 T 484 44"/>
+    </circle>
+    <!-- Live Pill -->
+    <rect x="406" y="10" width="126" height="22" rx="11" fill="#2c1610" stroke="#ff6b2b" stroke-opacity="0.7"/>
+    <circle cx="420" cy="21" r="3.5" fill="#38ef7d">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="430" y="25" class="m" font-size="10.5" font-weight="700" fill="#ffb894">LIVE 3D WORLD</text>
+    <text x="16" y="24" class="m" font-size="10.5" font-weight="700" fill="#8aa2c0">01 // WEBGL PHYSICS SANDBOX</text>
+  </g>
+
+  <!-- Title & Description -->
+  <text x="22" y="132" class="s" font-size="21" font-weight="700" fill="#ffffff">Interactive 3D Robotics Portfolio</text>
+  <text x="22" y="156" class="s" font-size="13" fill="#a8bad0">Drivable Three.js + Rapier3D physics open world featuring 7 controllable</text>
+  <text x="22" y="174" class="s" font-size="13" fill="#a8bad0">vehicles, procedural AI/Robotics landmarks, and the Classified GPA Vault.</text>
+
+  <!-- Tech Tags -->
+  <g transform="translate(22, 196)">
+    <rect x="0" y="0" width="84" height="24" rx="6" fill="#26181c" stroke="#ff6b2b" stroke-opacity="0.5"/>
+    <text x="42" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#ff9e70">Three.js</text>
+    <rect x="92" y="0" width="88" height="24" rx="6" fill="#26181c" stroke="#ff6b2b" stroke-opacity="0.5"/>
+    <text x="136" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#ff9e70">Rapier3D</text>
+    <rect x="188" y="0" width="64" height="24" rx="6" fill="#26181c" stroke="#ff6b2b" stroke-opacity="0.5"/>
+    <text x="220" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#ff9e70">GSAP</text>
+    <rect x="260" y="0" width="64" height="24" rx="6" fill="#26181c" stroke="#ff6b2b" stroke-opacity="0.5"/>
+    <text x="292" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#ff9e70">Vite</text>
+    <text x="534" y="16" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#ff6b2b">LAUNCH DEMO →</text>
+  </g>
+</svg>

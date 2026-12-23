@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 245" width="580" height="245" role="img" aria-label="EcoNova AI Auditor">
+  <defs>
+    <linearGradient id="c3bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1a19"/>
+      <stop offset="100%" stop-color="#111d24"/>
+    </linearGradient>
+    <style>
+      .s { font-family: 'Space Grotesk', 'Segoe UI', 'DejaVu Sans', sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="576" height="241" rx="16" fill="url(#c3bg)" stroke="#38ef7d" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <!-- Animated 4-Pillar Solarpunk HUD -->
+  <g transform="translate(18, 16)">
+    <rect x="0" y="0" width="544" height="86" rx="11" fill="#071213" stroke="#38ef7d" stroke-opacity="0.28"/>
+    <text x="16" y="22" class="m" font-size="10.5" font-weight="700" fill="#6ff5a4">03 // SOLARPUNK CITY AUDIT TELEMETRY</text>
+    <text x="528" y="22" text-anchor="end" class="m" font-size="10" fill="#89b8a4">PROF. TERRA • LLAMA 3</text>
+
+    <!-- 4 animated pillar bars -->
+    <g transform="translate(16, 36)">
+      <text x="0" y="10" class="m" font-size="10" fill="#a8c9be">MOBILITY</text>
+      <rect x="86" y="1" width="160" height="10" rx="5" fill="#17302d"/>
+      <rect x="86" y="1" width="128" height="10" rx="5" fill="#41e8ff">
+        <animate attributeName="width" values="108;144;122;108" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="0" y="34" class="m" font-size="10" fill="#a8c9be">ENERGY</text>
+      <rect x="86" y="25" width="160" height="10" rx="5" fill="#17302d"/>
+      <rect x="86" y="25" width="138" height="10" rx="5" fill="#ffd166">
+        <animate attributeName="width" values="120;150;132;120" dur="2.9s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="276" y="10" class="m" font-size="10" fill="#a8c9be">ECOLOGY</text>
+      <rect x="352" y="1" width="160" height="10" rx="5" fill="#17302d"/>
+      <rect x="352" y="1" width="146" height="10" rx="5" fill="#38ef7d">
+        <animate attributeName="width" values="130;156;140;130" dur="3.1s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="276" y="34" class="m" font-size="10" fill="#a8c9be">QoL IDX</text>
+      <rect x="352" y="25" width="160" height="10" rx="5" fill="#17302d"/>
+      <rect x="352" y="25" width="124" height="10" rx="5" fill="#c850ff">
+        <animate attributeName="width" values="104;142;120;104" dur="3.7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <text x="22" y="132" class="s" font-size="21" font-weight="700" fill="#ffffff">EcoNova AI Auditor &amp; HUD</text>
+  <text x="22" y="156" class="s" font-size="13" fill="#a8c4bc">Live Solarpunk game tracker, deterministic 4-pillar city audit engine,</text>
+  <text x="22" y="174" class="s" font-size="13" fill="#a8c4bc">and Groq Llama 3 AI Game Master with offline rulebook fallback.</text>
+
+  <g transform="translate(22, 196)">
+    <rect x="0" y="0" width="74" height="24" rx="6" fill="#0f2922" stroke="#38ef7d" stroke-opacity="0.5"/>
+    <text x="37" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#7ef7ad">Python</text>
+    <rect x="82" y="0" width="94" height="24" rx="6" fill="#0f2922" stroke="#38ef7d" stroke-opacity="0.5"/>
+    <text x="129" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#7ef7ad">Streamlit</text>
+    <rect x="184" y="0" width="92" height="24" rx="6" fill="#0f2922" stroke="#38ef7d" stroke-opacity="0.5"/>
+    <text x="230" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#7ef7ad">Groq LLM</text>
+    <text x="534" y="16" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#38ef7d">VIEW REPO →</text>
+  </g>
+</svg>

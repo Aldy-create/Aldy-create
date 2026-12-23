@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 245" width="580" height="245" role="img" aria-label="Spectral Subtraction Q15 DSP">
+  <defs>
+    <linearGradient id="c2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1322"/>
+      <stop offset="100%" stop-color="#13182e"/>
+    </linearGradient>
+    <style>
+      .s { font-family: 'Space Grotesk', 'Segoe UI', 'DejaVu Sans', sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="576" height="241" rx="16" fill="url(#c2bg)" stroke="#41e8ff" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <!-- Animated Noisy -> Clean DSP Signal Strip -->
+  <g transform="translate(18, 16)">
+    <rect x="0" y="0" width="544" height="86" rx="11" fill="#070c16" stroke="#41e8ff" stroke-opacity="0.28"/>
+    <line x1="272" y1="12" x2="272" y2="74" stroke="#41e8ff" stroke-dasharray="4 4" stroke-opacity="0.55"/>
+    <!-- Left: Noisy signal -->
+    <polyline fill="none" stroke="#ff6b2b" stroke-width="1.8" opacity="0.88"
+      points="18,52 28,32 38,66 48,26 58,64 68,40 78,72 88,24 98,58 108,34 118,68 128,28 138,62 148,38 158,70 168,26 178,60 188,36 198,66 208,30 218,58 228,42 238,64 248,32 258,52">
+      <animate attributeName="opacity" values="0.9;0.55;0.9" dur="1.8s" repeatCount="indefinite"/>
+    </polyline>
+    <!-- Right: Clean enhanced Q15 wave -->
+    <path fill="none" stroke="#41e8ff" stroke-width="2.4"
+      d="M 284 50 Q 308 22 332 50 T 380 50 T 428 50 T 476 50 T 524 50">
+      <animate attributeName="d"
+        values="M 284 50 Q 308 22 332 50 T 380 50 T 428 50 T 476 50 T 524 50;
+                M 284 50 Q 308 78 332 50 T 380 50 T 428 50 T 476 50 T 524 50;
+                M 284 50 Q 308 22 332 50 T 380 50 T 428 50 T 476 50 T 524 50"
+        dur="2.4s" repeatCount="indefinite"/>
+    </path>
+    <text x="16" y="21" class="m" font-size="10" font-weight="700" fill="#ff9e70">NOISY INPUT (8 kHz)</text>
+    <text x="286" y="21" class="m" font-size="10" font-weight="700" fill="#78f0ff">Q15 ENHANCED (+3.07 dB SNR)</text>
+  </g>
+
+  <text x="22" y="132" class="s" font-size="21" font-weight="700" fill="#ffffff">Spectral Subtraction Q15 DSP</text>
+  <text x="22" y="156" class="s" font-size="13" fill="#a8bad0">Real-time speech denoising on TMS320C6416T DSK (1 GHz) in fixed-point</text>
+  <text x="22" y="174" class="s" font-size="13" fill="#a8bad0">C/ASM: RTF 0.0226, 15.54 KB memory footprint, 0 real-time overruns.</text>
+
+  <g transform="translate(22, 196)">
+    <rect x="0" y="0" width="76" height="24" rx="6" fill="#0f2330" stroke="#41e8ff" stroke-opacity="0.5"/>
+    <text x="38" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#82f0ff">C (Q15)</text>
+    <rect x="84" y="0" width="114" height="24" rx="6" fill="#0f2330" stroke="#41e8ff" stroke-opacity="0.5"/>
+    <text x="141" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#82f0ff">TMS320C6416T</text>
+    <rect x="206" y="0" width="72" height="24" rx="6" fill="#0f2330" stroke="#41e8ff" stroke-opacity="0.5"/>
+    <text x="242" y="16" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#82f0ff">Python</text>
+    <text x="534" y="16" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#41e8ff">VIEW REPO →</text>
+  </g>
+</svg>

@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Aldy Alfaisal Pasaribu — AI &amp; Robotics Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b14"/>
+      <stop offset="50%" stop-color="#141026"/>
+      <stop offset="100%" stop-color="#0a1324"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e2f3ff"/>
+      <stop offset="82%" stop-color="#41e8ff"/>
+      <stop offset="100%" stop-color="#ff8547"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#41e8ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#41e8ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff6b2b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#41e8ff"/>
+      <stop offset="50%" stop-color="#c850ff"/>
+      <stop offset="100%" stop-color="#ff6b2b"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#41e8ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#41e8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6b2b" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ff6b2b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#41e8ff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clipCard">
+      <rect x="2" y="2" width="1196" height="256" rx="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', monospace; }
+      .sans { font-family: 'Space Grotesk', 'Segoe UI', 'DejaVu Sans', sans-serif; }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      @keyframes cycle1 { 0%, 28% { opacity: 1; } 33%, 95% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes cycle2 { 0%, 30% { opacity: 0; } 34%, 62% { opacity: 1; } 67%, 100% { opacity: 0; } }
+      @keyframes cycle3 { 0%, 64% { opacity: 0; } 68%, 95% { opacity: 1; } 100% { opacity: 0; } }
+      .orbit1 { transform-origin: 122px 130px; animation: spinSlow 16s linear infinite; }
+      .orbit2 { transform-origin: 122px 130px; animation: spinRev 11s linear infinite; }
+      .liveDot { animation: pulseDot 1.6s ease-in-out infinite; }
+      .role1 { animation: cycle1 9s ease-in-out infinite; }
+      .role2 { animation: cycle2 9s ease-in-out infinite; }
+      .role3 { animation: cycle3 9s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipCard)">
+    <rect x="0" y="0" width="1200" height="260" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#grid)"/>
+
+    <!-- Ambient Glows -->
+    <circle cx="122" cy="130" r="150" fill="url(#glowCyan)"/>
+    <circle cx="1040" cy="145" r="175" fill="url(#glowOrange)"/>
+
+    <!-- Animated horizontal circuit pulse lines -->
+    <path d="M 0 38 H 340 L 364 54 H 820 L 844 38 H 1200" fill="none" stroke="#41e8ff" stroke-opacity="0.16" stroke-width="1.2"/>
+    <path d="M 0 226 H 260 L 284 210 H 890 L 914 226 H 1200" fill="none" stroke="#c850ff" stroke-opacity="0.18" stroke-width="1.2"/>
+    <rect x="-260" y="1.5" width="260" height="3" fill="url(#beam)">
+      <animate attributeName="x" from="-260" to="1200" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1200" y="255.5" width="260" height="3" fill="url(#beam)">
+      <animate attributeName="x" from="1200" to="-260" dur="5.0s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Left Emblem: Orbiting Gyro Rings + Portfolio "A" Monogram -->
+    <g class="orbit1">
+      <circle cx="122" cy="130" r="66" fill="none" stroke="url(#accentRing)" stroke-width="2" stroke-dasharray="28 14 8 14" opacity="0.85"/>
+      <circle cx="188" cy="130" r="4" fill="#41e8ff"/>
+      <circle cx="56" cy="130" r="3" fill="#ff6b2b"/>
+    </g>
+    <g class="orbit2">
+      <circle cx="122" cy="130" r="52" fill="none" stroke="#41e8ff" stroke-width="1.4" stroke-dasharray="10 8" opacity="0.55"/>
+      <circle cx="122" cy="78" r="3.5" fill="#c850ff"/>
+    </g>
+    <rect x="86" y="94" width="72" height="72" rx="18" fill="#161224" stroke="#ff6b2b" stroke-opacity="0.6" stroke-width="1.6"/>
+    <!-- Custom geometric "A" logo matching portfolio favicon -->
+    <path d="M122 106 L142 150 H132 L127.3 139.2 H116.7 L112 150 H102 L122 106 Z M119.9 131.4 H124.1 L122 126.4 L119.9 131.4 Z" fill="#ff6b2b"/>
+
+    <!-- Center Typography Block -->
+    <g transform="translate(226, 66)">
+      <!-- Status Pill -->
+      <rect x="0" y="-2" width="358" height="26" rx="13" fill="#121a2d" stroke="#41e8ff" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="16" cy="11" r="4.5" fill="#38ef7d" class="liveDot"/>
+      <text x="30" y="15" class="mono" font-size="11.5" font-weight="700" fill="#a8d8ff" letter-spacing="1.0">ONLINE // UNIVERSITAS PRASETIYA MULYA • ID</text>
+
+      <!-- Main Name -->
+      <text x="0" y="72" class="sans" font-size="44" font-weight="700" fill="url(#titleGrad)" letter-spacing="0.8">ALDY ALFAISAL PASARIBU</text>
+
+      <!-- Cycling Roles -->
+      <g transform="translate(0, 102)">
+        <text x="0" y="0" class="mono role1" font-size="16" font-weight="700" fill="#41e8ff" letter-spacing="1.4">&gt; AI &amp; ROBOTICS UNDERGRADUATE // EMBEDDED IoT</text>
+        <text x="0" y="0" class="mono role2" font-size="16" font-weight="700" fill="#ff8547" letter-spacing="1.4">&gt; REAL-TIME DSP (Q15) &amp; COMPUTER VISION (YOLOv8)</text>
+        <text x="0" y="0" class="mono role3" font-size="16" font-weight="700" fill="#d88cff" letter-spacing="1.4">&gt; INTERACTIVE 3D WEB (THREE.JS) &amp; AI SYSTEMS</text>
+      </g>
+
+      <!-- Tagline -->
+      <text x="0" y="132" class="sans" font-size="14.5" fill="#9fb2cc">Bridging embedded IoT, computer vision, and human-centered software.</text>
+
+      <!-- Quick Metric Chips -->
+      <g transform="translate(0, 150)">
+        <rect x="0" y="0" width="142" height="24" rx="6" fill="#1a1630" stroke="#c850ff" stroke-opacity="0.45"/>
+        <text x="12" y="16" class="mono" font-size="11" font-weight="700" fill="#e2b8ff">LAB TA • AIR24</text>
+
+        <rect x="152" y="0" width="174" height="24" rx="6" fill="#13222d" stroke="#41e8ff" stroke-opacity="0.45"/>
+        <text x="164" y="16" class="mono" font-size="11" font-weight="700" fill="#8ef0ff">QUANTUM COORD</text>
+
+        <rect x="336" y="0" width="176" height="24" rx="6" fill="#261717" stroke="#ff6b2b" stroke-opacity="0.55"/>
+        <text x="348" y="16" class="mono" font-size="11" font-weight="700" fill="#ffb085">GPA: [ CLASSIFIED ]</text>
+      </g>
+    </g>
+
+    <!-- Right DSP Spectrum Analyzer Panel -->
+    <g>
+      <rect x="900" y="54" width="266" height="152" rx="14" fill="#0d1222" fill-opacity="0.78" stroke="#41e8ff" stroke-opacity="0.25" stroke-width="1.2"/>
+      <text x="918" y="77" class="mono" font-size="10.5" font-weight="700" fill="#7c96b8" letter-spacing="1.1">LIVE FFT TELEMETRY // 8kHz</text>
+      <circle cx="1146" cy="73" r="3.5" fill="#ff6b2b" class="liveDot"/>
+      <line x1="918" y1="184" x2="1148" y2="184" stroke="#41e8ff" stroke-opacity="0.3" stroke-width="1"/>
+  <rect x="918" y="136" width="8" height="46" rx="4" fill="#41e8ff" opacity="0.9"><animate attributeName="height" values="12;46;20;40;12" dur="0.85s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="y" values="170;136;162;142;170" dur="0.85s" begin="-0.00s" repeatCount="indefinite"/></rect>
+  <rect x="931" y="119" width="8" height="63" rx="4" fill="#41e8ff" opacity="0.9"><animate attributeName="height" values="18;63;28;55;18" dur="1.07s" begin="-0.14s" repeatCount="indefinite"/><animate attributeName="y" values="164;119;154;127;164" dur="1.07s" begin="-0.14s" repeatCount="indefinite"/></rect>
+  <rect x="944" y="102" width="8" height="80" rx="4" fill="#52d2ff" opacity="0.9"><animate attributeName="height" values="24;80;36;70;24" dur="1.29s" begin="-0.28s" repeatCount="indefinite"/><animate attributeName="y" values="158;102;146;112;158" dur="1.29s" begin="-0.28s" repeatCount="indefinite"/></rect>
+  <rect x="957" y="85" width="8" height="97" rx="4" fill="#70b5ff" opacity="0.9"><animate attributeName="height" values="12;97;43;85;12" dur="1.51s" begin="-0.42s" repeatCount="indefinite"/><animate attributeName="y" values="170;85;139;97;170" dur="1.51s" begin="-0.42s" repeatCount="indefinite"/></rect>
+  <rect x="970" y="120" width="8" height="62" rx="4" fill="#9492ff" opacity="0.9"><animate attributeName="height" values="18;62;27;54;18" dur="1.73s" begin="-0.56s" repeatCount="indefinite"/><animate attributeName="y" values="164;120;155;128;164" dur="1.73s" begin="-0.56s" repeatCount="indefinite"/></rect>
+  <rect x="983" y="103" width="8" height="79" rx="4" fill="#b56eff" opacity="0.9"><animate attributeName="height" values="24;79;35;69;24" dur="0.85s" begin="-0.70s" repeatCount="indefinite"/><animate attributeName="y" values="158;103;147;113;158" dur="0.85s" begin="-0.70s" repeatCount="indefinite"/></rect>
+  <rect x="996" y="86" width="8" height="96" rx="4" fill="#c850ff" opacity="0.9"><animate attributeName="height" values="12;96;43;84;12" dur="1.07s" begin="-0.84s" repeatCount="indefinite"/><animate attributeName="y" values="170;86;139;98;170" dur="1.07s" begin="-0.84s" repeatCount="indefinite"/></rect>
+  <rect x="1009" y="121" width="8" height="61" rx="4" fill="#db57c8" opacity="0.9"><animate attributeName="height" values="18;61;27;53;18" dur="1.29s" begin="-0.98s" repeatCount="indefinite"/><animate attributeName="y" values="164;121;155;129;164" dur="1.29s" begin="-0.98s" repeatCount="indefinite"/></rect>
+  <rect x="1022" y="104" width="8" height="78" rx="4" fill="#ec5f8d" opacity="0.9"><animate attributeName="height" values="24;78;35;68;24" dur="1.51s" begin="-1.12s" repeatCount="indefinite"/><animate attributeName="y" values="158;104;147;114;158" dur="1.51s" begin="-1.12s" repeatCount="indefinite"/></rect>
+  <rect x="1035" y="87" width="8" height="95" rx="4" fill="#f96654" opacity="0.9"><animate attributeName="height" values="12;95;42;83;12" dur="1.73s" begin="-1.26s" repeatCount="indefinite"/><animate attributeName="y" values="170;87;140;99;170" dur="1.73s" begin="-1.26s" repeatCount="indefinite"/></rect>
+  <rect x="1048" y="122" width="8" height="60" rx="4" fill="#ff6b2b" opacity="0.9"><animate attributeName="height" values="18;60;27;52;18" dur="0.85s" begin="-1.40s" repeatCount="indefinite"/><animate attributeName="y" values="164;122;155;130;164" dur="0.85s" begin="-1.40s" repeatCount="indefinite"/></rect>
+  <rect x="1061" y="105" width="8" height="77" rx="4" fill="#ff8438" opacity="0.9"><animate attributeName="height" values="24;77;34;67;24" dur="1.07s" begin="-1.54s" repeatCount="indefinite"/><animate attributeName="y" values="158;105;148;115;158" dur="1.07s" begin="-1.54s" repeatCount="indefinite"/></rect>
+  <rect x="1074" y="88" width="8" height="94" rx="4" fill="#ffa248" opacity="0.9"><animate attributeName="height" values="12;94;42;82;12" dur="1.29s" begin="-1.68s" repeatCount="indefinite"/><animate attributeName="y" values="170;88;140;100;170" dur="1.29s" begin="-1.68s" repeatCount="indefinite"/></rect>
+  <rect x="1087" y="123" width="8" height="59" rx="4" fill="#6de89c" opacity="0.9"><animate attributeName="height" values="18;59;26;51;18" dur="1.51s" begin="-1.82s" repeatCount="indefinite"/><animate attributeName="y" values="164;123;156;131;164" dur="1.51s" begin="-1.82s" repeatCount="indefinite"/></rect>
+  <rect x="1100" y="106" width="8" height="76" rx="4" fill="#38ef7d" opacity="0.9"><animate attributeName="height" values="24;76;34;66;24" dur="1.73s" begin="-1.96s" repeatCount="indefinite"/><animate attributeName="y" values="158;106;148;116;158" dur="1.73s" begin="-1.96s" repeatCount="indefinite"/></rect>
+  <rect x="1113" y="89" width="8" height="93" rx="4" fill="#38ef7d" opacity="0.9"><animate attributeName="height" values="12;93;41;81;12" dur="0.85s" begin="-2.10s" repeatCount="indefinite"/><animate attributeName="y" values="170;89;141;101;170" dur="0.85s" begin="-2.10s" repeatCount="indefinite"/></rect>
+  <rect x="1126" y="124" width="8" height="58" rx="4" fill="#41e8ff" opacity="0.9"><animate attributeName="height" values="18;58;26;51;18" dur="1.07s" begin="-2.24s" repeatCount="indefinite"/><animate attributeName="y" values="164;124;156;131;164" dur="1.07s" begin="-2.24s" repeatCount="indefinite"/></rect>
+  <rect x="1139" y="107" width="8" height="75" rx="4" fill="#41e8ff" opacity="0.9"><animate attributeName="height" values="24;75;33;66;24" dur="1.29s" begin="-2.38s" repeatCount="indefinite"/><animate attributeName="y" values="158;107;149;116;158" dur="1.29s" begin="-2.38s" repeatCount="indefinite"/></rect>
+      <text x="1033" y="198" text-anchor="middle" class="mono" font-size="8.6" fill="#839ec0">RTF 0.0226  •  Q15 FIXED-POINT  •  0 OVERRUNS</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="2" y="2" width="1196" height="256" rx="18" fill="none" stroke="url(#accentRing)" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>
